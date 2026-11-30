@@ -7,7 +7,6 @@ public class Lcm {
         int b = sc.nextInt();
         
         findLcm(a,b);
-       
         sc.close();
     }
 
