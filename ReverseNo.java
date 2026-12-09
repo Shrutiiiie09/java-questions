@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Reverse1 {
+public class ReverseNo {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
