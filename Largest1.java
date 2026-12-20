@@ -3,7 +3,7 @@ import java.util.Scanner;
 public class Largest1 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-
+        System.out.print("largest num: ");
         int n = sc.nextInt();
         int largest=0;
         int digit;
