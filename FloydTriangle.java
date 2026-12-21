@@ -3,7 +3,7 @@ import java.util.Scanner;
 public class FloydTriangle {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-
+        System.out.print("num: ");
         int n = sc.nextInt();
         int num = 1;
 
@@ -12,7 +12,7 @@ public class FloydTriangle {
                 System.out.print(num + " ");
                 num++;
             }
-            System.out.println();
+            System.out.print(num + " ");
         }
 
         sc.close();
