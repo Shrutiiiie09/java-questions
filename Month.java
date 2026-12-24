@@ -2,7 +2,8 @@ import java.util.Scanner;
 public class Month{
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-      int month = sc. nextInt();
+        System.out.print("number: ");
+        int month = sc. nextInt();
         switch (month) {
             case 1:
             System.out.println("january");
