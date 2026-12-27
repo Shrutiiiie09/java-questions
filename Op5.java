@@ -3,6 +3,7 @@ public class Op5 {
        public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
+        System.out.print("digit= ");
         int marks = sc.nextInt();
 
         if(marks>100){
